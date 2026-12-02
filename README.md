@@ -39,6 +39,10 @@ LOC = lines of Scala code (reported by [cloc](https://github.com/AlDanial/cloc))
 
 The remaining benchmarks target specific compiler aspects (pattern matching, implicit resolution, inlining, etc.). Most are adapted from the previous benchmark suite.
 
+### Interactive benchmarks
+
+[InteractiveBenchmarksWeekly](bench/scala/InteractiveBenchmarksWeekly.scala) measures `InteractiveDriver`., The idea is that every test might be wired up differently, with each testing different InteractiveDriver features, e.g.: interactiveFirstRequestSourcePathTastyQuery and interactiveLaterRequestsSourcePathTastyQuery test the use of InteractiveDriver with -sourcepath based compilation (Metals' V2 model).
+
 ### Runtime benchmarks
 
 - [Are We Fast Yet?](bench-sources/areWeFastYet): classic benchmark suite ported to Scala, including Bounce, Brainfuck, CD, DeltaBlue, GCBench, Json, Kmeans, List, Mandelbrot, NBody, Permute, Queens, Richards, and Tracer.
