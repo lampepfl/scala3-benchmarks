@@ -27,6 +27,10 @@ export const benchmarkCategories: BenchmarkCategory[] = [
     suites: ["CompilationBenchmarksXsbti"],
   },
   {
+    name: "Interactive",
+    suites: ["InteractiveBenchmarks"],
+  },
+  {
     name: "Runtime – Optimizer",
     suites: ["RuntimeBenchmarksOptimizerSmall"],
   },
