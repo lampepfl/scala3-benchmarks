@@ -37,7 +37,7 @@ jobs:
         env:
           BENCHMARKBUILD: "yes"
         run: |
-          sbt --no-colors clean community-build/prepareCommunityBuild
+          sbt --no-colors ';clean;community-build/prepareCommunityBuild'
           VERSION=$(cat community-build/scala3-bootstrapped.version)
           echo "COMPILER_VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "Compiler version: $VERSION"
