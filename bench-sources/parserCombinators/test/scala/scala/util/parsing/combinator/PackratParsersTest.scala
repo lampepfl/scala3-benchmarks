@@ -22,7 +22,7 @@ class PackratParsersTest {
 
   @Test
   def test1: Unit = {
-    import grammars1._
+    import grammars1.*
     val head = phrase(term)
 
     def extractResult(r : ParseResult[Int]): Int = r match {
@@ -76,7 +76,7 @@ class PackratParsersTest {
 
   @Test
   def test2: Unit = {
-    import grammars2._
+    import grammars2.*
     val head = phrase(exp)
 
     def extractResult(r : ParseResult[Int]): Int = r match {
@@ -100,7 +100,7 @@ class PackratParsersTest {
 
   @Test
   def test3: Unit = {
-    import grammars3._
+    import grammars3.*
     val head = phrase(AnBnCn)
     def extractResult(r: ParseResult[AnBnCnResult]): AnBnCnResult = r match {
       case Success(a,_) => a
@@ -140,8 +140,8 @@ class PackratParsersTest {
 
   @Test
   def test4: Unit = {
-    import grammars4._
-    import grammars4.parser._
+    import grammars4.*
+    import grammars4.parser.*
 
     def extractResult(r: ParseResult[Res]): Res = r match {
       case Success(a,_) => a

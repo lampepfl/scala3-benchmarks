@@ -12,7 +12,7 @@
 
 package scala.util.parsing.input
 
-import org.junit.Assert._
+import org.junit.Assert.*
 import org.junit.Test
 
 class gh64 {

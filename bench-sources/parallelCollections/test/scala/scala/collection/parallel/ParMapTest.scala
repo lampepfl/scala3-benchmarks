@@ -12,10 +12,10 @@
 
 package scala.collection.parallel
 
-import scala.collection._
-import scala.collection.parallel.CollectionConverters._
+import scala.collection.*
+import scala.collection.parallel.CollectionConverters.*
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 // based on run/parmap-ops.scala partest
 class ParMapTest {

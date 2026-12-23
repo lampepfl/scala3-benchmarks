@@ -13,7 +13,7 @@
 package scala.collection.concurrent.ctries_new
 
 import scala.collection.concurrent.TrieMap
-import scala.collection.parallel.CollectionConverters._
+import scala.collection.parallel.CollectionConverters.*
 import org.junit.Test
 
 class ConcurrentMapSpec extends Spec {

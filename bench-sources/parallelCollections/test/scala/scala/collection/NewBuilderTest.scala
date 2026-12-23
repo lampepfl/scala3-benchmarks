@@ -12,15 +12,15 @@
 
 package scala.collection
 
-import scala.{collection => sc}
-import scala.collection.{mutable => scm, immutable => sci, `parallel` => scp, concurrent => scc}
-import scala.collection.parallel.{mutable => scpm, immutable => scpi}
+import scala.{collection as sc}
+import scala.collection.{mutable as scm, immutable as sci, `parallel` as scp, concurrent as scc}
+import scala.collection.parallel.{mutable as scpm, immutable as scpi}
 
 import org.junit.runner.RunWith
 import org.junit.runners.JUnit4
 import org.junit.Test
 import scala.reflect.ClassTag
-import org.junit.Assert._
+import org.junit.Assert.*
 
 /* Tests various maps by making sure they all agree on the same answers. */
 @RunWith(classOf[JUnit4])

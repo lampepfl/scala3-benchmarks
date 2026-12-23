@@ -1,6 +1,6 @@
 package pl.tictactoe.core
 
-import cats.syntax.all._
+import cats.syntax.all.*
 
 class GameSpec extends munit.FunSuite:
 

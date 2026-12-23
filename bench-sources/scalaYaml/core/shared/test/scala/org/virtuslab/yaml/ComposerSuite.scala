@@ -1,11 +1,11 @@
 package org.virtuslab.yaml
 
 import org.virtuslab.yaml.Node
-import org.virtuslab.yaml.Node._
+import org.virtuslab.yaml.Node.*
 import org.virtuslab.yaml.internal.load.compose.ComposerImpl
 import org.virtuslab.yaml.internal.load.parse.Event
-import org.virtuslab.yaml.internal.load.parse.EventKind._
-import org.virtuslab.yaml.syntax.YamlPrimitive._
+import org.virtuslab.yaml.internal.load.parse.EventKind.*
+import org.virtuslab.yaml.syntax.YamlPrimitive.*
 
 /** Examples taken from https://yaml.org/spec/1.2/spec.html#id2759963
   */

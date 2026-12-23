@@ -13,11 +13,11 @@
 package scala.collection.parallel
 
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
-import java.util.concurrent.{ForkJoinPool, ForkJoinWorkerThread}, ForkJoinPool._
+import java.util.concurrent.{ForkJoinPool, ForkJoinWorkerThread}, ForkJoinPool.*
 
-import CollectionConverters._
+import CollectionConverters.*
 
 class TaskTest {
   @Test
@@ -57,7 +57,7 @@ class TaskTest {
   // was: Wrong exception: expected scala.collection.parallel.TaskTest$SpecialControl$1 but was java.lang.IllegalArgumentException
   @Test
   def `t10276 exception does not suppress itself when merging`: Unit = {
-    import TestSupport._
+    import TestSupport.*
     import scala.util.control.ControlThrowable
     class SpecialControl extends ControlThrowable("special")
     val SpecialExcept = new SpecialControl

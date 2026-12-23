@@ -12,7 +12,7 @@
 
 package scala
 
-import org.junit.Assert._
+import org.junit.Assert.*
 import org.junit.{Ignore, Test}
 
 import scala.collection.mutable.ArrayBuffer

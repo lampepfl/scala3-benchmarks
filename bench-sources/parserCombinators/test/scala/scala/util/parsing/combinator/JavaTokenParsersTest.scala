@@ -22,7 +22,7 @@ class JavaTokenParsersTest {
   @Test
   def parseDecimalNumber: Unit = {
     object TestJavaTokenParsers extends JavaTokenParsers
-    import TestJavaTokenParsers._
+    import TestJavaTokenParsers.*
     assertEquals("1.1", decimalNumber(new CharArrayReader("1.1".toCharArray)).get)
     assertEquals("1.", decimalNumber(new CharArrayReader("1.".toCharArray)).get)
     assertEquals(".1", decimalNumber(new CharArrayReader(".1".toCharArray)).get)
@@ -34,7 +34,7 @@ class JavaTokenParsersTest {
   @Test
   def parseJavaIdent: Unit = {
     object javaTokenParser extends JavaTokenParsers
-    import javaTokenParser._
+    import javaTokenParser.*
     def parseSuccess(s: String): Unit = {
       val parseResult = parseAll(ident, s)
       parseResult match {
@@ -71,7 +71,7 @@ class JavaTokenParsersTest {
   @Test
   def repeatedlyParsesTest: Unit = {
     object TestTokenParser extends JavaTokenParsers
-    import TestTokenParser._
+    import TestTokenParser.*
     val p = ident ~ "(?i)AND".r.*
 
     val parseResult = parseAll(p, "start")
@@ -103,7 +103,7 @@ class JavaTokenParsersTest {
   @Test
   def optionParserTest: Unit = {
     object TestTokenParser extends JavaTokenParsers
-    import TestTokenParser._
+    import TestTokenParser.*
     val p = opt(ident)
 
     val parseResult = parseAll(p, "-start")

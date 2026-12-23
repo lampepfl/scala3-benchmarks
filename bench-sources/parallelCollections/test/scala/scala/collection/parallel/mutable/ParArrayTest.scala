@@ -13,7 +13,7 @@
 package scala.collection.parallel.mutable
 
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 class ParArrayTest extends scala.collection.concurrent.ctries_old.Spec {
 

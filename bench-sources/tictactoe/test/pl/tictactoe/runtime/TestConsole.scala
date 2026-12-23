@@ -2,7 +2,7 @@ package pl.tictactoe.runtime
 
 import cats.effect.kernel.Ref
 import cats.effect.IO
-import munit.Assertions._
+import munit.Assertions.*
 
 class TestConsole private (
     inputs: Ref[IO, List[String]],

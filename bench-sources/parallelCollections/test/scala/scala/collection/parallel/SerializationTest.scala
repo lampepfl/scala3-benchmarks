@@ -13,7 +13,7 @@
 package scala.collection.parallel
 
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 // based on jvm/serialization-new.scala partest
 class SerializationTest {
@@ -40,7 +40,7 @@ class SerializationTest {
 
   @Test
   def testParallel: Unit = {
-    import scala.collection.parallel._
+    import scala.collection.parallel.*
     // UnrolledBuffer
     val ub = new collection.mutable.UnrolledBuffer[String]
     ub ++= List("one", "two")

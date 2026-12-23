@@ -25,7 +25,7 @@ class RegexParsersTest {
       def p: Parser[ResultType] = (sign.? ~ number).withErrorMessage("Number expected!")
       def q: Parser[ResultType] = (sign.? ~! number).withErrorMessage("Number expected!")
     }
-    import parser._
+    import parser.*
     def extractResult(r: ParseResult[ResultType]): ResultType = r match {
       case Success(r, _) => r
       case r => sys.error(r.toString)
@@ -60,7 +60,7 @@ class RegexParsersTest {
       def q: Parser[ResultType] = quote ~>! string <~! quote
       def halfQuoted = quote ~ string ^^ { case q ~ s => q + s }
     }
-    import parser._
+    import parser.*
     assertTrue(parseAll(p, "\"asdf").isInstanceOf[Failure])
     assertTrue(parseAll(p, "asdf\"").isInstanceOf[Failure])
     assertTrue(parseAll(q | quote, "\"").isInstanceOf[Error])
@@ -88,7 +88,7 @@ class RegexParsersTest {
 
       def test: Parser[String ~ String] = keyword ~ ident
     }
-    import parser._
+    import parser.*
 
     val failure1 = parseAll(test, "if false").asInstanceOf[Failure]
     assertEquals("Input doesn't match filter: false", failure1.msg)
@@ -107,7 +107,7 @@ class RegexParsersTest {
         (a ~ b) <- word ~ word
       } yield (b, a)
     }
-    import parser._
+    import parser.*
 
     val success = parseAll(twoWords, "first second").asInstanceOf[Success[(String, String)]]
     assertEquals(("second", "first"), success.get)
@@ -120,7 +120,7 @@ class RegexParsersTest {
 
       def twoNums =  num ~ (num | err("error!"))
     }
-    import parser._
+    import parser.*
 
     // this used to return a Failure (for the second num)
     val error = parseAll(twoNums, "458   bar")
@@ -138,7 +138,7 @@ class RegexParsersTest {
       def node: Parser[Node] = "[a-z]+".r ~ ":" ~ "[a-z]+".r ^^ { case a ~ _ ~ b => Node(a, b) }
     }
 
-    import parser._
+    import parser.*
 
     val success0 = parseAll(top, "{ a : b c : d}").get
     assertEquals(List(List(Node("a", "b"), Node("c", "d"))), success0)
@@ -161,7 +161,7 @@ class RegexParsersTest {
     }
 
     def test(src: String, expect: String, column: Int): Unit = {
-      import parser._
+      import parser.*
       val result = parseAll(top, src)
       result match {
         case Failure(msg, next) =>
@@ -184,7 +184,7 @@ class RegexParsersTest {
       def condition: Parser[String] = "TRUE" | "FALSE"
     }
 
-    import parser._
+    import parser.*
     val res = parseAll(top, "IF FALSE THEN 1 IF TRUE THEN 1 END")
     res match {
       case Failure(msg, next) =>

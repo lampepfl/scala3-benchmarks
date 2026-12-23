@@ -1,7 +1,7 @@
 package org.virtuslab.yaml
 package parser
 
-import org.virtuslab.yaml.internal.load.parse.EventKind._
+import org.virtuslab.yaml.internal.load.parse.EventKind.*
 
 class CommentSpec extends BaseYamlSuite {
 

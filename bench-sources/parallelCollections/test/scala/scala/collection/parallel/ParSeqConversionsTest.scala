@@ -12,10 +12,10 @@
 
 package scala.collection.parallel
 
-import CollectionConverters._
+import CollectionConverters.*
 
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 // test conversions between collections
 // based on run/pc-conversions.scala partest

@@ -13,7 +13,7 @@
 package scala.collection
 
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 import scala.collection.mutable.Buffer
 import scala.collection.parallel.immutable.ParVector
@@ -126,10 +126,10 @@ class CollectionConversionsTest {
 
   // Tests checking that implicit conversions are correctly triggered for various types of collections
   def testImplicitConverters(): Unit = {
-    import scala.{collection => sc}
-    import scala.collection.{mutable => scm, immutable => sci}
+    import scala.{collection as sc}
+    import scala.collection.{mutable as scm, immutable as sci}
 
-    import scala.collection.parallel.CollectionConverters._
+    import scala.collection.parallel.CollectionConverters.*
 
     // Iterable
     val xs1 = sc.Iterable(1, 2, 3).par

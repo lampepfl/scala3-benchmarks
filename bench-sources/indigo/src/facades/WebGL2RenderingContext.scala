@@ -157,7 +157,7 @@ object WebGL2RenderingContext {
 @nowarn
 @js.native
 @JSGlobal
-class WebGLVertexArrayObject private[this] () extends js.Object
+class WebGLVertexArrayObject /*private[this]*/ () extends js.Object
 
 object ColorAttachments {
   val COLOR_ATTACHMENT0: Int  = 0x8ce0

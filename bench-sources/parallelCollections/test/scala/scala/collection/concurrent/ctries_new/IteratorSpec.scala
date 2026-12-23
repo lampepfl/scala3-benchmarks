@@ -12,7 +12,7 @@
 
 package scala.collection.concurrent.ctries_new
 
-import collection._
+import collection.*
 import collection.concurrent.TrieMap
 import org.junit.Test
 

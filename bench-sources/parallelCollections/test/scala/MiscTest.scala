@@ -10,10 +10,10 @@
  * additional information regarding copyright ownership.
  */
 
-import collection._
-import scala.collection.parallel.CollectionConverters._
+import collection.*
+import scala.collection.parallel.CollectionConverters.*
 import org.junit.Test
-import org.junit.Assert._
+import org.junit.Assert.*
 
 import scala.collection.parallel.ParSeq
 
@@ -63,7 +63,7 @@ class MiscTest {
   @Test
   def si4895: Unit = {
     def checkPar(sz: Int): Unit = {
-      import collection._
+      import collection.*
       val hs = mutable.HashSet[Int]() ++ (1 to sz)
       assertEquals((2 to (sz + 1)), hs.par.map(_ + 1).seq.toSeq.sorted)
     }

@@ -1,6 +1,6 @@
 package test.fansi
 
-import utest._
+import utest.*
 
 
 object FansiTests extends TestSuite{

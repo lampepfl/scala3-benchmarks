@@ -12,7 +12,7 @@
 
 package scala.util.parsing.combinator
 
-import scala.util.parsing.input._
+import scala.util.parsing.input.*
 
 import org.junit.Test
 import org.junit.Assert.assertTrue

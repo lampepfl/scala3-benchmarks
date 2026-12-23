@@ -1,6 +1,6 @@
 package org.virtuslab.yaml.tokenizer
 
-import org.virtuslab.yaml._
+import org.virtuslab.yaml.*
 import org.virtuslab.yaml.internal.load.reader.StringReader
 
 class StringReaderSuite extends munit.FunSuite {

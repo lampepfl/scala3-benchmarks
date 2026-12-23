@@ -31,7 +31,7 @@ class gh56 {
 
   @Test
   def test1: Unit = {
-    import grammar._
+    import grammar.*
 
     val expr =
       """/* an unclosed comment
@@ -53,7 +53,7 @@ class gh56 {
 
   @Test
   def test2: Unit = {
-    import grammar._
+    import grammar.*
 
     val expr = "/* an unclosed comment without newline"
 

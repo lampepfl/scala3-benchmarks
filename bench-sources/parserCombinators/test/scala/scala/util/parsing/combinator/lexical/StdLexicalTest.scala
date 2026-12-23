@@ -34,7 +34,7 @@ class StdLexicalTest {
   def parseKeyword: Unit = {
     object Lexer extends StdLexical
     Lexer.reserved add "keyword"
-    import Lexer._
+    import Lexer.*
     assertEquals(
       List(Keyword("keyword"), Identifier("id")),
       lex(Lexer, "keyword id")
@@ -45,7 +45,7 @@ class StdLexicalTest {
   def parseDelimiters: Unit = {
     object Lexer extends StdLexical
     Lexer.delimiters ++= List("(", ")", "=>")
-    import Lexer._
+    import Lexer.*
     assertEquals(
       List(Keyword("("), Identifier("id1"), Keyword(")"), Keyword("=>"), Identifier("id2")),
       lex(Lexer, "(id1) => id2")
@@ -55,7 +55,7 @@ class StdLexicalTest {
   @Test
   def parseNumericLiterals: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
     assertEquals(
       List(NumericLit("1"), NumericLit("21"), NumericLit("321")),
       lex(Lexer, " 1 21 321 ")
@@ -65,7 +65,7 @@ class StdLexicalTest {
   @Test
   def parseStringLiterals: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
     assertEquals(
       List(StringLit("double double"), StringLit("single single"), StringLit("double'double"), StringLit("single\"single")),
       lex(Lexer, """
@@ -80,7 +80,7 @@ class StdLexicalTest {
   @Test
   def parseUnclosedStringLiterals: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
 
     // Unclosed double quoted string at end of input.
     assertEquals(
@@ -110,7 +110,7 @@ class StdLexicalTest {
   @Test
   def parseIllegalCharacter: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
     assertEquals(
       List(Identifier("we"), ErrorToken("illegal character"), Identifier("scala")),
       lex(Lexer, "we\u2665scala")
@@ -120,7 +120,7 @@ class StdLexicalTest {
   @Test
   def parseComments: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
 
     // Single-line comments.
     assertEquals(
@@ -138,7 +138,7 @@ class StdLexicalTest {
   @Test
   def parseUnclosedComments: Unit = {
     object Lexer extends StdLexical
-    import Lexer._
+    import Lexer.*
 
     assertEquals(
       List(Identifier("id"), ErrorToken("unclosed comment")),

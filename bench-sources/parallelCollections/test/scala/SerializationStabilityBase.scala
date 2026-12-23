@@ -12,7 +12,7 @@
 
 package scala
 
-import javax.xml.bind.DatatypeConverter._
+import javax.xml.bind.DatatypeConverter.*
 import java.nio.file.{ Path, Paths, Files }
 import org.junit.Test
 

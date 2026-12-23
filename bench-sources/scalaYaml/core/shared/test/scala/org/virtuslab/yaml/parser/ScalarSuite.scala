@@ -1,7 +1,7 @@
 package org.virtuslab.yaml
 package parser
 
-import org.virtuslab.yaml.internal.load.parse.EventKind._
+import org.virtuslab.yaml.internal.load.parse.EventKind.*
 import org.virtuslab.yaml.internal.load.reader.token.ScalarStyle
 
 class ScalarSpec extends BaseYamlSuite {
@@ -518,7 +518,7 @@ class ScalarSpec extends BaseYamlSuite {
   }
 
   test("quoted values are read as String type") {
-    import org.virtuslab.yaml.{StringOps => SO, _}
+    import org.virtuslab.yaml.{StringOps as SO, *}
     val isStringType: Seq[Boolean] = Seq(
       """ "123" """,
       """ "0xFFFF" """,
