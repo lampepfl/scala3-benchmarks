@@ -17,7 +17,7 @@ import scala.collection.{AnyConstr, BufferedIterator, Iterator, SeqOps}
 import scala.collection.generic.DefaultSignalling
 import scala.collection.generic.AtomicIndexFlag
 import scala.collection.generic.VolatileAbort
-import scala.collection.parallel.ParallelCollectionImplicits._
+import scala.collection.parallel.ParallelCollectionImplicits.*
 import scala.annotation.unchecked.uncheckedVariance
 
 /** A template trait for sequences of type `ParSeq[T]`, representing

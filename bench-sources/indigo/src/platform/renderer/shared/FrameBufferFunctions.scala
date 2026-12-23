@@ -33,7 +33,7 @@ object FrameBufferFunctions {
       width: Int,
       height: Int
   ): FrameBufferComponents.SingleOutput = {
-    import ColorAttachments._
+    import ColorAttachments.*
 
     val frameBuffer: WebGLFramebuffer = gl.createFramebuffer()
 
@@ -49,7 +49,7 @@ object FrameBufferFunctions {
   }
 
   def createFrameBufferMulti(gl: WebGLRenderingContext, width: Int, height: Int): FrameBufferComponents.MultiOutput = {
-    import ColorAttachments._
+    import ColorAttachments.*
     // val minTextureCount: Int          = Math.max(0, textureCount)
     val frameBuffer: WebGLFramebuffer = gl.createFramebuffer()
 

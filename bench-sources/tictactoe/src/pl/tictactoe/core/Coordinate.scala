@@ -1,7 +1,7 @@
 package pl.tictactoe.core
 
 import cats.Show
-import cats.syntax.all._
+import cats.syntax.all.*
 
 final case class Coordinate(x: Int, y: Int) {
 

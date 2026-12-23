@@ -135,7 +135,7 @@ object ParHashSet extends ParSetFactory[ParHashSet] {
 private[immutable] abstract class HashSetCombiner[T]
 extends scala.collection.parallel.BucketCombiner[T, ParHashSet[T], Any, HashSetCombiner[T]](HashSetCombiner.rootsize) {
 //self: EnvironmentPassingCombiner[T, ParHashSet[T]] =>
-  import HashSetCombiner._
+  import HashSetCombiner.*
   val emptyTrie = OldHashSet.empty[T]
 
   def addOne(elem: T) = {

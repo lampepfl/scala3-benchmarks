@@ -14,8 +14,8 @@ package scala.collection.parallel
 
 import scala.collection.immutable.{OldHashMap, OldHashSet}
 import scala.language.implicitConversions
-import scala.{collection => sc}
-import scala.collection.{immutable => sci, mutable => scm, concurrent => scc}
+import scala.{collection as sc}
+import scala.collection.{immutable as sci, mutable as scm, concurrent as scc}
 
 /** Extension methods for `.par` on sequential collections. */
 object CollectionConverters {

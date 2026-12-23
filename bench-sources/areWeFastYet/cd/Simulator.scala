@@ -1,6 +1,6 @@
 package cd
 
-import som._
+import som.*
 
 final class Simulator(numAircraft: Int) {
   val aircraft = new Vector[CallSign]();

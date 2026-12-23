@@ -16,7 +16,7 @@
 
 package tracer
 
-import dom._
+import dom.*
 
 // 'event' null means scalar we are benchmarking
 class RenderScene extends Scene {

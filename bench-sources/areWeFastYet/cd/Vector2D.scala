@@ -2,7 +2,7 @@ package cd
 
 final class Vector2D(val x: Double, val y: Double)
     extends Comparable[Vector2D] {
-  import Vector2D._
+  import Vector2D.*
 
   def plus(other: Vector2D): Vector2D =
     new Vector2D(x + other.x, y + other.y)

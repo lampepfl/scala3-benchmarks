@@ -84,7 +84,7 @@ end Version
 object Version:
   case class ParseException(msg: String, cause: Throwable = null) extends Exception(msg, cause)
 
-  import fastparse.{parse => fpParse, *}, NoWhitespace.*
+  import fastparse.{parse as fpParse, *}, NoWhitespace.*
 
   object parser:
     // TODO test for negative numbers

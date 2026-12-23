@@ -2,7 +2,7 @@ package cd
 
 
 final class RedBlackTree[K <: Comparable[K], V] {
-  import RedBlackTree._
+  import RedBlackTree.*
 
   var root: Node[K, V] = null
 

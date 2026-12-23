@@ -69,7 +69,7 @@ trait ParFlatHashTable[T] extends scala.collection.mutable.FlatHashTable[T] {
       scala.Seq(fstit, sndit)
     } else scala.Seq(this)
 
-    import DebugUtils._
+    import DebugUtils.*
     override def debugInformation = buildString {
       append =>
       append("Parallel flat hash table iterator")

@@ -145,16 +145,16 @@ sealed trait Batch[+A]:
     Batch.Wrapped(_jsArray.map(f))
 
   def maxBy[B](f: A => B)(using ord: Ordering[B]): A =
-    _jsArray.maxBy(f)(ord)
+    _jsArray.maxBy(f)(using ord)
 
   def maxByOption[B](f: A => B)(using ord: Ordering[B]): Option[A] =
-    Option.when(_jsArray.nonEmpty)(_jsArray.maxBy(f)(ord))
+    Option.when(_jsArray.nonEmpty)(_jsArray.maxBy(f)(using ord))
 
   def minBy[B](f: A => B)(using ord: Ordering[B]): A =
-    _jsArray.minBy(f)(ord)
+    _jsArray.minBy(f)(using ord)
 
   def minByOption[B](f: A => B)(using ord: Ordering[B]): Option[A] =
-    Option.when(_jsArray.nonEmpty)(_jsArray.minBy(f)(ord))
+    Option.when(_jsArray.nonEmpty)(_jsArray.minBy(f)(using ord))
 
   /** Converts the batch into a String`
     * @return

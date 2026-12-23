@@ -69,7 +69,7 @@ object AudioContextProxy:
     Array("scalafix:DisableSyntax.null", "scalafix:DisableSyntax.throw")
   )
   final case class WebKitAudioContext(context: js.Dynamic) extends AudioContextProxy:
-    import scalajs.js.JSConverters._
+    import scalajs.js.JSConverters.*
 
     def createBufferSource(): AudioBufferSourceNode =
       context.createBufferSource().asInstanceOf[AudioBufferSourceNode]

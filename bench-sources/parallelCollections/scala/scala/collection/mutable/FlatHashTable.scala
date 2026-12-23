@@ -29,7 +29,7 @@ import scala.util.hashing.byteswap32
  *  @tparam A   the type of the elements contained in the $coll.
  */
 private[collection] trait FlatHashTable[A] extends FlatHashTable.HashUtils[A] {
-  import FlatHashTable._
+  import FlatHashTable.*
 
   private def tableDebug = false
 

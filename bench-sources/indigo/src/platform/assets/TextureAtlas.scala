@@ -15,7 +15,7 @@ import scalajs.js.JSConverters.*
 
 object TextureAtlas {
 
-  import TextureAtlasFunctions._
+  import TextureAtlasFunctions.*
 
   val IdPrefix: String = "atlas_"
 

@@ -14,7 +14,7 @@ package scala
 package collection.parallel
 package mutable
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.parallel.mutable.ParHashMap.DefaultEntry
 import scala.collection.mutable.HashEntry
 import scala.collection.mutable.HashTable
@@ -225,7 +225,7 @@ extends scala.collection.parallel.BucketCombiner[(K, V), ParHashMap[K, V], Defau
   private[ParHashMapCombiner] class AddingHashTable(numelems: Int, lf: Int, _seedvalue: Int) extends HashTable[K, V, DefaultEntry[K, V]]
     with WithContents[K, V, DefaultEntry[K, V]] {
 
-    import HashTable._
+    import HashTable.*
     _loadFactor = lf
     table = new Array[HashEntry[K, DefaultEntry[K, V]]](capacity(sizeForThreshold(_loadFactor, numelems)))
     tableSize = 0

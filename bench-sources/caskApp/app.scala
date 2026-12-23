@@ -1,6 +1,6 @@
 package app
 
-import scalatags.Text.all._
+import scalatags.Text.all.*
 
 object MinimalApplication extends cask.MainRoutes {
   var messages = Vector(

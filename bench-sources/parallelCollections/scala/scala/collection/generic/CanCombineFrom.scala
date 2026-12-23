@@ -14,7 +14,7 @@ package scala
 package collection
 package generic
 
-import scala.collection.parallel._
+import scala.collection.parallel.*
 
 /** A base trait for `parallel` builder factories.
  *

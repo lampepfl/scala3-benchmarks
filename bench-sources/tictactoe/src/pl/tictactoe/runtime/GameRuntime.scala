@@ -1,8 +1,8 @@
 package pl.tictactoe.runtime
 
 import cats.effect.IO
-import cats.syntax.all._
-import pl.tictactoe.core._
+import cats.syntax.all.*
+import pl.tictactoe.core.*
 
 final class GameRuntime(console: Console):
 

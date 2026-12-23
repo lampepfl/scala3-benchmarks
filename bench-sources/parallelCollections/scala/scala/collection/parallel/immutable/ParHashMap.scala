@@ -157,7 +157,7 @@ object ParHashMap extends ParMapFactory[ParHashMap, OldHashMap] {
 private[parallel] abstract class HashMapCombiner[K, V]
 extends scala.collection.parallel.BucketCombiner[(K, V), ParHashMap[K, V], (K, V), HashMapCombiner[K, V]](HashMapCombiner.rootsize) {
 //self: EnvironmentPassingCombiner[(K, V), ParHashMap[K, V]] =>
-  import HashMapCombiner._
+  import HashMapCombiner.*
   val emptyTrie = OldHashMap.empty[K, V]
 
   def addOne(elem: (K, V)) = {

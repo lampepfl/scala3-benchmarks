@@ -15,7 +15,7 @@ package collection.parallel
 
 import java.util.concurrent.{ForkJoinPool, RecursiveAction, ForkJoinWorkerThread}
 import scala.concurrent.ExecutionContext
-import scala.util.control.Breaks._
+import scala.util.control.Breaks.*
 import scala.annotation.unchecked.uncheckedVariance
 
 trait Task[R, +Tp] {
@@ -211,7 +211,7 @@ trait AdaptiveWorkStealingTasks extends Tasks {
 }
 
 object FutureThreadPoolTasks {
-  import java.util.concurrent._
+  import java.util.concurrent.*
 
   val numCores = Runtime.getRuntime.availableProcessors
 
@@ -313,8 +313,8 @@ trait AdaptiveWorkStealingForkJoinTasks extends ForkJoinTasks with AdaptiveWorkS
  *  the work encapsulated in each task.
  */
 private[parallel] final class FutureTasks(executor: ExecutionContext) extends Tasks {
-  import scala.concurrent._
-  import scala.util._
+  import scala.concurrent.*
+  import scala.util.*
 
   private val maxdepth = (math.log(parallelismLevel) / math.log(2) + 1).toInt
 

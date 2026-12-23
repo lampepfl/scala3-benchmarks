@@ -14,7 +14,7 @@ package scala
 package collection
 package parallel.mutable
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.parallel.{ ParIterableLike, Combiner }
 
 /** A template trait for mutable `parallel` iterable collections.

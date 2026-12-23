@@ -14,7 +14,7 @@ package scala
 package collection
 package parallel.immutable
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.parallel.ParSetLike
 import scala.collection.parallel.Combiner
 

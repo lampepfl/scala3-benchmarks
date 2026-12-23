@@ -182,7 +182,7 @@ extends GenericParCompanion[CC] {
    */
   def range[T: Integral](start: T, end: T, step: T): CC[T] = {
     val num = implicitly[Integral[T]]
-    import num._
+    import num.*
 
     if (step == zero) throw new IllegalArgumentException("zero step")
     val b = newBuilder[T]

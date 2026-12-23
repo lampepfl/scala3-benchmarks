@@ -17,7 +17,7 @@ import scala.language.implicitConversions
 import scala.collection.mutable.Builder
 import scala.collection.mutable.ArrayBuffer
 import scala.collection.{CustomParallelizable, IterableOps, Parallel}
-import scala.collection.generic._
+import scala.collection.generic.*
 import immutable.HashMapCombiner
 import scala.reflect.ClassTag
 import scala.annotation.unchecked.uncheckedVariance
@@ -1458,7 +1458,7 @@ extends IterableOnce[T @uncheckedVariance]
     debugBuffer += s
   }
 
-  import scala.collection.DebugUtils._
+  import scala.collection.DebugUtils.*
   private[parallel] def printDebugBuffer() = println(buildString {
     append =>
     for (s <- debugBuffer) {

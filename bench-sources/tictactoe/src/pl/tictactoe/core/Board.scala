@@ -1,6 +1,6 @@
 package pl.tictactoe.core
 
-import cats.syntax.all._
+import cats.syntax.all.*
 import cats.Show
 import scala.collection.immutable.ArraySeq
 

@@ -1,9 +1,9 @@
 package scala.today
 
 import scalatags.Text.all.*
-import scalatags.Text.tags2.{style => styleTag, title => siteTitle, nav}
-import scalatags.Text.svgTags.{attr => _, *}
-import scalatags.Text.svgAttrs.{width => svgWidth, height => svgHeight, fill => svgFill, viewBox => svgViewBox, d}
+import scalatags.Text.tags2.{style as styleTag, title as siteTitle, nav}
+import scalatags.Text.svgTags.{attr as _, *}
+import scalatags.Text.svgAttrs.{width as svgWidth, height as svgHeight, fill as svgFill, viewBox as svgViewBox, d}
 import scala.today.db.ProjectWithLatestRelease
 import java.time.OffsetDateTime
 import java.time.format.DateTimeFormatter

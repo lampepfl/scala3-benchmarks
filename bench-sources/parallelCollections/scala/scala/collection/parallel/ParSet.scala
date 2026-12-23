@@ -14,7 +14,7 @@ package scala
 package collection
 package parallel
 
-import scala.collection.generic._
+import scala.collection.generic.*
 
 /** A template trait for `parallel` sets.
  *

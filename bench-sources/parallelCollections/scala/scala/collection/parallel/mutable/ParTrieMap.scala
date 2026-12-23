@@ -13,7 +13,7 @@
 package scala
 package collection.parallel.mutable
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.parallel.Combiner
 import scala.collection.parallel.IterableSplitter
 import scala.collection.parallel.Task

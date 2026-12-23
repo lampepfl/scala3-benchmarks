@@ -170,7 +170,7 @@ trait Foldable[F[_]] extends FoldableParent[F] { self =>
   def to[A, G[_]](fa: F[A])(implicit c: CanBuildFrom[Nothing, A, G[A]]): G[A] = {
     import scala.language.reflectiveCalls
     val builder = c.asInstanceOf[{def apply(): scala.collection.mutable.Builder[A, G[A]]}].apply()
-    foldLeft(fa, builder)(_ += _).result
+    foldLeft(fa, builder)(_ += _).result()
   }
 
   def toIList[A](fa: F[A]): IList[A] =

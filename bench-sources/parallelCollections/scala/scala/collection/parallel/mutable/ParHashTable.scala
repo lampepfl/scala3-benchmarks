@@ -181,7 +181,7 @@ private[collection] object ParHashTable {
     val seedvalue: Int,
     val sizemap: Array[Int]
   ) {
-    import scala.collection.DebugUtils._
+    import scala.collection.DebugUtils.*
     private[collection] def debugInformation = buildString {
       append =>
         append("Hash table contents")

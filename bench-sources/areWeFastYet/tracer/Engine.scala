@@ -16,7 +16,7 @@
 
 package tracer
 
-import dom._
+import dom.*
 
 case class EngineConfiguration(
   imageWidth: Int = 100,

@@ -20,7 +20,7 @@ import OldHashSet.{OldHashSet1, OldHashSetCollision1, HashTrieSet}
 import collection.Iterator
 import scala.collection.mutable.ArrayBuffer
 
-import scala.annotation.unchecked.{uncheckedVariance => uV}
+import scala.annotation.unchecked.{uncheckedVariance as uV}
 import scala.annotation.tailrec
 
 /** Abandons any pretense of type safety for speed.  You can't say I

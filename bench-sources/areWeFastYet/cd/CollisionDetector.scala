@@ -1,9 +1,9 @@
 package cd
 
-import som._
+import som.*
 
 final class CollisionDetector {
-  import CollisionDetector._
+  import CollisionDetector.*
 
   private val state = new RedBlackTree[CallSign, Vector3D]()
 

@@ -1,12 +1,12 @@
 package pl.tictactoe.core
 
-import cats.syntax.all._
+import cats.syntax.all.*
 import cats.Eval
 import scala.annotation.tailrec
 
 final case class Game(fields: Board, status: GameStatus, moves: Int):
 
-  import Game._
+  import Game.*
 
   def move(c: Coordinate, p: Player): Either[GameError, Game] =
     status match

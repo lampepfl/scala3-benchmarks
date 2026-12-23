@@ -17,7 +17,7 @@ import java.io.{ObjectInputStream, ObjectOutputStream}
 
 import collection.{Iterator, MapFactory, StrictOptimizedIterableOps, StrictOptimizedMapOps}
 import collection.Hashing.{computeHash, keepBits}
-import scala.annotation.unchecked.{uncheckedVariance => uV}
+import scala.annotation.unchecked.{uncheckedVariance as uV}
 import java.lang.{Integer, String, System}
 
 import scala.collection.mutable.{Builder, ImmutableBuilder}

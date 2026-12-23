@@ -13,7 +13,7 @@
 package scala
 package collection.parallel
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.parallel.mutable.ParArrayCombiner
 
 /** A template trait for `parallel` iterable collections.

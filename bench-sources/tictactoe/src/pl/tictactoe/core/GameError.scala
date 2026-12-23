@@ -1,6 +1,6 @@
 package pl.tictactoe.core
 
-import cats.syntax.all._
+import cats.syntax.all.*
 
 enum GameError(msg: String) extends Throwable(msg):
   case FieldAlreadyTaken(c: Coordinate, p: Player) extends GameError(show"The field $c is already taken by $p.")

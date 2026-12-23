@@ -15,7 +15,7 @@ package collection.parallel.mutable
 
 
 
-import scala.collection.generic._
+import scala.collection.generic.*
 import scala.collection.mutable.FlatHashTable
 import scala.collection.parallel.Combiner
 import scala.collection.mutable.UnrolledBuffer
@@ -93,7 +93,7 @@ extends ParSet[T]
     init(in, x => ())
   }
 
-  import scala.collection.DebugUtils._
+  import scala.collection.DebugUtils.*
   override def debugInformation = buildString {
     append =>
     append("Parallel flat hash table set")
